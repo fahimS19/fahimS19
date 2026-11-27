@@ -155,7 +155,7 @@ A real-time messaging application featuring threaded conversations and persisten
 
 ### 📚 Currently Learning
 
-- **Kubernetes:**
+- **Kubernetes**
 - **AWS**
 - **Data Engineering**
 ---
